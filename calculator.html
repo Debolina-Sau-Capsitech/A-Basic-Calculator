@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Basic_Calculator</title>
+  </head>
+  <body class="bg-white">
+    <div
+      class="flex flex-col md:flex-row justify-center items-center h-screen gap-4 p-4"
+    >
+      <div class="w-80 bg-black text-white rounded p-4">
+        <div class="flex justify-between items-center mb-4">
+          <span class="text-xl font-semibold">Calculator</span>
+
+          <button id="menu-btn" class="text-white text-3xl">&#9776;</button>
+        </div>
+
+        <div
+          id="history-panel"
+          class="absolute left-0 w-64 bg-gray-200 text-black p-4 overflow-y-auto shadow-lg border-r-2 border-gray-400 transform -translate-x-full transition-transform duration-300 top-1/2 -translate-y-1/2 h-[520px] rounded-md "
+        >
+          <h2 class="text-xl font-bold mb-4">History</h2>
+          <ul id="history-list" class="space-y-2"></ul>
+        </div>
+
+        <input
+          id="display"
+          class="w-full h-[120px] bg-black text-white text-right text-3xl px-4 border border-gray-700 mb-4"
+          type="text"
+        />
+
+        <!-- Buttons -->
+        <div class="grid grid-cols-4 gap-4">
+          <!-- First row-->
+          <button
+            id="button"
+            class="bg-slate-500 text-xl rounded-3xl h-[50px] hover:bg-slate-600"
+          >
+            C
+          </button>
+          <button
+            id="button"
+            class="bg-slate-500 text-xl rounded-3xl h-[50px] hover:bg-slate-600"
+          >
+            +/-
+          </button>
+          <button
+            id="button"
+            class="bg-slate-500 text-xl rounded-3xl h-[50px] hover:bg-slate-600"
+          >
+            %
+          </button>
+          <button
+            id="button"
+            class="bg-amber-400 text-xl rounded-3xl h-[50px] hover:bg-amber-500"
+          >
+            /
+          </button>
+
+          <!-- Second row-->
+          <button
+            id="button"
+            class="bg-slate-400 text-xl rounded-3xl h-[50px] hover:bg-slate-500"
+          >
+            7
+          </button>
+          <button
+            id="button"
+            class="bg-slate-400 text-xl rounded-3xl h-[50px] hover:bg-slate-500"
+          >
+            8
+          </button>
+          <button
+            id="button"
+            class="bg-slate-400 text-xl rounded-3xl h-[50px] hover:bg-slate-500"
+          >
+            9
+          </button>
+          <button
+            id="button"
+            class="bg-amber-400 text-xl rounded-3xl h-[50px] hover:bg-amber-500"
+          >
+            *
+          </button>
+
+          <!-- Third row-->
+          <button
+            id="button"
+            class="bg-slate-400 text-xl rounded-3xl h-[50px] hover:bg-slate-500"
+          >
+            4
+          </button>
+          <button
+            id="button"
+            class="bg-slate-400 text-xl rounded-3xl h-[50px] hover:bg-slate-500"
+          >
+            5
+          </button>
+          <button
+            id="button"
+            class="bg-slate-400 text-xl rounded-3xl h-[50px] hover:bg-slate-500"
+          >
+            6
+          </button>
+          <button
+            id="button"
+            class="bg-amber-400 text-xl rounded-3xl h-[50px] hover:bg-amber-500"
+          >
+            -
+          </button>
+
+          <!-- Forth row-->
+          <button
+            id="button"
+            class="bg-slate-400 text-xl rounded-3xl h-[50px] hover:bg-slate-500"
+          >
+            1
+          </button>
+          <button
+            id="button"
+            class="bg-slate-400 text-xl rounded-3xl h-[50px] hover:bg-slate-500"
+          >
+            2
+          </button>
+          <button
+            id="button"
+            class="bg-slate-400 text-xl rounded-3xl h-[50px] hover:bg-slate-500"
+          >
+            3
+          </button>
+          <button
+            id="button"
+            class="bg-amber-400 text-xl rounded-3xl h-[50px] hover:bg-amber-500"
+          >
+            +
+          </button>
+
+          <!--Fifth row-->
+          <button
+            id="button"
+            class="bg-slate-400 text-xl rounded-3xl h-[50px] hover:bg-slate-500"
+          >
+            0
+          </button>
+          <button
+            id="button"
+            class="bg-slate-400 text-xl rounded-3xl h-[50px] hover:bg-slate-500"
+          >
+            .
+          </button>
+          <button
+            id="button"
+            class="bg-slate-400 text-xl rounded-3xl h-[50px] hover:bg-slate-500"
+          >
+            =
+          </button>
+          <button
+            id="button"
+            class="bg-amber-400 text-xl rounded-3xl h-[50px] hover:bg-amber-500"
+          >
+            ❌
+          </button>
+        </div>
+      </div>
+    </div>
+    <script src="calculator.js"></script>
+  </body>
+</html>
